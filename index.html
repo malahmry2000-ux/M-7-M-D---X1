@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>M 7 M D - X</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ========================= */
+/* إعدادات عامة */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* خلفية احترافية */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:200%;
+    height:200%;
+
+    background:
+    radial-gradient(#ffffff08 1px, transparent 1px);
+
+    background-size:40px 40px;
+
+    animation:bgMove 18s linear infinite;
+
+    z-index:-1;
+}
+
+@keyframes bgMove{
+
+    from{
+        transform:translate(0,0);
+    }
+
+    to{
+        transform:translate(-150px,-150px);
+    }
+
+}
+
+/* ========================= */
+/* النافبار */
+/* ========================= */
+
+nav{
+
+    position:fixed;
+
+    top:0;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 50px;
+
+    background:rgba(0,0,0,0.7);
+
+    backdrop-filter:blur(12px);
+
+    border-bottom:
+    1px solid rgba(255,255,255,0.05);
+
+    z-index:1000;
+}
+
+.logo{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    color:white;
+
+    letter-spacing:3px;
+
+    text-shadow:0 0 20px white;
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:25px;
+}
+
+nav ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+
+    color:#999;
+}
+
+/* ========================= */
+/* الرئيسية */
+/* ========================= */
+
+.hero{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+.hero-box{
+
+    background:rgba(15,15,15,0.7);
+
+    border:1px solid rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(12px);
+
+    padding:60px;
+
+    border-radius:30px;
+
+    box-shadow:
+    0 0 40px rgba(255,255,255,0.08);
+
+    transform-style:preserve-3d;
+
+    animation:float 5s ease-in-out infinite;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+.hero h1{
+
+    font-size:90px;
+
+    color:white;
+
+    letter-spacing:5px;
+
+    text-shadow:0 0 30px white;
+}
+
+.hero p{
+
+    margin-top:15px;
+
+    color:#bbb;
+
+    font-size:22px;
+}
+
+.hero button{
+
+    margin-top:30px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:white;
+
+    color:black;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    font-weight:bold;
+}
+
+.hero button:hover{
+
+    transform:scale(1.08);
+}
+
+/* ========================= */
+/* الأقسام */
+/* ========================= */
+
+section{
+
+    padding:120px 20px;
+
+    text-align:center;
+}
+
+section h2{
+
+    color:white;
+
+    font-size:45px;
+
+    margin-bottom:40px;
+}
+
+/* ========================= */
+/* الكروت */
+/* ========================= */
+
+.card,
+.dashboard,
+.discord-box,
+.live-box{
+
+    background:rgba(15,15,15,0.75);
+
+    border:1px solid rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:25px;
+
+    box-shadow:
+    0 0 35px rgba(255,255,255,0.05);
+
+    transition:0.4s;
+}
+
+.card:hover,
+.dashboard:hover,
+.discord-box:hover,
+.live-box:hover{
+
+    transform:
+    translateY(-10px)
+    rotateX(2deg)
+    rotateY(2deg);
+}
+
+/* ========================= */
+/* الحسابات */
+/* ========================= */
+
+.accounts{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+}
+
+.card{
+
+    width:260px;
+
+    padding:30px;
+}
+
+.card h3{
+
+    color:white;
+
+    margin-bottom:15px;
+}
+
+.card a{
+
+    color:#ccc;
+
+    text-decoration:none;
+}
+
+.delete-btn{
+
+    margin-top:20px;
+
+    padding:10px 20px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:white;
+
+    color:black;
+
+    cursor:pointer;
+
+    font-weight:bold;
+}
+
+/* ========================= */
+/* الدسكورد */
+/* ========================= */
+
+.discord-box{
+
+    max-width:650px;
+
+    margin:auto;
+
+    padding:45px;
+}
+
+.discord-box a{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:14px 30px;
+
+    background:white;
+
+    border-radius:14px;
+
+    text-decoration:none;
+
+    color:black;
+
+    font-weight:bold;
+}
+
+/* ========================= */
+/* البث */
+/* ========================= */
+
+.live-box{
+
+    max-width:700px;
+
+    margin:auto;
+
+    padding:45px;
+}
+
+/* ========================= */
+/* لوحة التحكم */
+/* ========================= */
+
+.dashboard{
+
+    max-width:700px;
+
+    margin:auto;
+
+    padding:45px;
+}
+
+.dashboard input{
+
+    width:100%;
+
+    padding:16px;
+
+    margin:12px 0;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#111;
+
+    color:white;
+
+    outline:none;
+}
+
+.dashboard button{
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:white;
+
+    color:black;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    font-weight:bold;
+}
+
+.dashboard button:hover{
+
+    transform:scale(1.05);
+}
+
+/* ========================= */
+/* الفوتر */
+/* ========================= */
+
+footer{
+
+    text-align:center;
+
+    padding:30px;
+
+    background:#000;
+
+    color:#777;
+}
+
+/* ========================= */
+/* responsive */
+/* ========================= */
+
+@media(max-width:768px){
+
+    nav{
+
+        padding:20px;
+
+        flex-direction:column;
+
+        gap:15px;
+    }
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+    }
+
+    .hero h1{
+
+        font-size:55px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- النافبار -->
+<!-- ========================= -->
+
+<nav>
+
+    <div class="logo">
+        M 7 M D - X
+    </div>
+
+    <ul>
+
+        <li><a href="#home">الرئيسية</a></li>
+
+        <li><a href="#accounts">الحسابات</a></li>
+
+        <li><a href="#discord">الدسكورد</a></li>
+
+        <li><a href="#live">البث</a></li>
+
+        <li><a href="#dashboard">لوحة التحكم</a></li>
+
+    </ul>
+
+</nav>
+
+<!-- ========================= -->
+<!-- الرئيسية -->
+<!-- ========================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-box">
+
+        <h1>M 7 M D - X</h1>
+
+        <p>
+           صانع محتوى صاعد وستريمر
+        </p>
+
+        <button onclick="goDiscord()">
+            دخول الدسكورد
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- الحسابات -->
+<!-- ========================= -->
+
+<section id="accounts">
+
+    <h2>
+        الحسابات
+    </h2>
+
+    <div class="accounts"
+    id="accountsContainer">
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- الدسكورد -->
+<!-- ========================= -->
+
+<section id="discord">
+
+    <h2>
+        الدسكورد
+    </h2>
+
+    <div class="discord-box">
+
+        <p>
+            انضم إلى سيرفر الدسكورد الخاص بنا
+        </p>
+
+        <a href="https://discord.gg/"
+        target="_blank">
+
+        دخول السيرفر
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- بث Kick -->
+<!-- ========================= -->
+
+<section id="live">
+
+    <h2>
+        البث المباشر
+    </h2>
+
+    <div class="live-box">
+
+        <p id="liveStatus">
+            جاري فحص البث...
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- لوحة التحكم -->
+<!-- ========================= -->
+
+<section id="dashboard">
+
+    <h2>
+        لوحة التحكم
+    </h2>
+
+    <!-- تسجيل الدخول -->
+
+    <div class="dashboard"
+    id="loginBox">
+
+        <h3>
+            تسجيل الدخول
+        </h3>
+
+        <input type="text"
+        id="username"
+        placeholder="اسم المستخدم">
+
+        <input type="password"
+        id="password"
+        placeholder="كلمة المرور">
+
+        <button onclick="login()">
+            تسجيل الدخول
+        </button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <!-- التحكم -->
+
+    <div class="dashboard"
+    id="controlPanel"
+    style="display:none; margin-top:30px;">
+
+        <h3>
+            إضافة حساب جديد
+        </h3>
+
+        <input type="text"
+        id="accountName"
+        placeholder="اسم المنصة">
+
+        <input type="text"
+        id="accountLink"
+        placeholder="رابط الحساب">
+
+        <button onclick="addAccount()">
+            إضافة الحساب
+        </button>
+
+        <br><br>
+
+        <button onclick="logout()">
+            تسجيل الخروج
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- الفوتر -->
+<!-- ========================= -->
+
+<footer>
+
+    © 2026 IMOH جميع الحقوق محفوظة
+
+</footer>
+
+<script>
+
+/* ========================= */
+/* اسم حساب Kick */
+/* ========================= */
+
+const kickUsername = "اسم_حسابك";
+
+/* ========================= */
+/* الانتقال للدسكورد */
+/* ========================= */
+
+function goDiscord(){
+
+    document
+    .getElementById("discord")
+    .scrollIntoView({
+
+        behavior:"smooth"
+
+    });
+
+}
+
+/* ========================= */
+/* تحميل الحسابات */
+/* ========================= */
+
+window.onload = function(){
+
+    let accounts =
+
+    JSON.parse(
+    localStorage.getItem("accounts"))
+
+    || [];
+
+    accounts.forEach(acc => {
+
+        createCard(acc.name, acc.link);
+
+    });
+
+}
+
+/* ========================= */
+/* تسجيل الدخول */
+/* ========================= */
+
+function login(){
+
+    let user =
+
+    document
+    .getElementById("username").value;
+
+    let pass =
+
+    document
+    .getElementById("password").value;
+
+    let msg =
+
+    document
+    .getElementById("message");
+
+    if(user === "M 7 M D - X"
+    && pass === "507"){
+
+        msg.innerHTML =
+        "تم تسجيل الدخول بنجاح";
+
+        msg.style.color =
+        "lime";
+
+        document
+        .getElementById("controlPanel")
+        .style.display = "block";
+
+    }else{
+
+        msg.innerHTML =
+        "بيانات الدخول غير صحيحة";
+
+        msg.style.color =
+        "red";
+    }
+
+}
+
+/* ========================= */
+/* تسجيل خروج */
+/* ========================= */
+
+function logout(){
+
+    document
+    .getElementById("controlPanel")
+    .style.display = "none";
+
+    document
+    .getElementById("message")
+    .innerHTML =
+    "تم تسجيل الخروج";
+
+}
+
+/* ========================= */
+/* إضافة حساب */
+/* ========================= */
+
+function addAccount(){
+
+    let name =
+
+    document
+    .getElementById("accountName").value;
+
+    let link =
+
+    document
+    .getElementById("accountLink").value;
+
+    if(name === "" || link === ""){
+
+        alert("اكتب جميع البيانات");
+
+        return;
+    }
+
+    createCard(name, link);
+
+    let accounts =
+
+    JSON.parse(
+    localStorage.getItem("accounts"))
+
+    || [];
+
+    accounts.push({
+
+        name:name,
+        link:link
+
+    });
+
+    localStorage.setItem(
+    "accounts",
+
+    JSON.stringify(accounts));
+
+    document
+    .getElementById("accountName").value = "";
+
+    document
+    .getElementById("accountLink").value = "";
+
+}
+
+/* ========================= */
+/* إنشاء بطاقة */
+/* ========================= */
+
+function createCard(name, link){
+
+    let container =
+
+    document
+    .getElementById("accountsContainer");
+
+    let card =
+
+    document
+    .createElement("div");
+
+    card.classList.add("card");
+
+    card.innerHTML = `
+
+        <h3>${name}</h3>
+
+        <a href="${link}"
+        target="_blank">
+
+        فتح الحساب
+
+        </a>
+
+        <br>
+
+        <button class="delete-btn"
+        onclick="deleteCard(this, '${name}')">
+
+        حذف
+
+        </button>
+
+    `;
+
+    container.appendChild(card);
+
+}
+
+/* ========================= */
+/* حذف حساب */
+/* ========================= */
+
+function deleteCard(button, name){
+
+    button.parentElement.remove();
+
+    let accounts =
+
+    JSON.parse(
+    localStorage.getItem("accounts"))
+
+    || [];
+
+    accounts =
+
+    accounts.filter(
+    acc => acc.name !== name);
+
+    localStorage.setItem(
+    "accounts",
+
+    JSON.stringify(accounts));
+
+}
+
+/* ========================= */
+/* فحص بث Kick */
+/* ========================= */
+
+async function checkKickLive(){
+
+    try{
+
+        const response =
+
+        await fetch(
+        `https://kick.com/api/v2/channels/${kickUsername}`
+        );
+
+        const data =
+        await response.json();
+
+        const liveStatus =
+
+        document
+        .getElementById("liveStatus");
+
+        if(data.livestream !== null){
+
+            liveStatus.innerHTML = `
+
+            🔴 البث مباشر الآن
+
+            <br><br>
+
+            🎮 ${data.livestream.session_title}
+
+            <br><br>
+
+            👁 ${data.livestream.viewer_count} مشاهد
+
+            <br><br>
+
+            <a href="https://kick.com/${kickUsername}"
+            target="_blank"
+            style="
+            color:black;
+            background:white;
+            padding:12px 25px;
+            border-radius:12px;
+            text-decoration:none;
+            display:inline-block;
+            ">
+
+            مشاهدة البث
+
+            </a>
+
+            `;
+
+        }else{
+
+            liveStatus.innerHTML =
+            "⚫ لا يوجد بث مباشر حالياً";
+
+        }
+
+    }catch(error){
+
+        document
+        .getElementById("liveStatus")
+        .innerHTML =
+        "حدث خطأ أثناء جلب البث";
+
+    }
+
+}
+
+/* تشغيل فحص البث */
+
+checkKickLive();
+
+/* تحديث كل 30 ثانية */
+
+setInterval(checkKickLive, 30000);
+
+</script>
+
+</body>
+</html>
